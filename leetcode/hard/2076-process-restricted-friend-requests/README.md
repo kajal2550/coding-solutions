@@ -72,9 +72,9 @@ Request 3: Person 3 and person 4 cannot be friends since person 0 and person 1 w
 ## Solution
 
 **Language:** Java  
-**Runtime:** 43 ms (beats 91.71%)  
-**Memory:** 46.7 MB (beats 48.07%)  
-**Submitted:** 2026-11-29T12:59:04.830Z  
+**Runtime:** 0 ms  
+**Memory:** 41.7 MB  
+**Submitted:** 2026-11-29T12:59:12.488Z  
 
 ```java
 class Solution {
